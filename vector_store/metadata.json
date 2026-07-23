@@ -1,0 +1,5 @@
+{
+  "num_chunks": 50,
+  "num_pages": 50,
+  "model": "intfloat/multilingual-e5-large"
+}
